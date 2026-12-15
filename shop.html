@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | SEUMIM</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+KR:wght@400;500;800;900&family=Noto+Serif+KR:wght@300&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== 상단바 ===== -->
+  <header class="gnb" id="gnb">
+    <div class="gnb__inner">
+      <a href="https://dladusdn4562-bot.github.io/seumim-main/" class="gnb__logo">SEUMIM</a>
+      <nav class="gnb__menu" aria-label="주요 메뉴">
+        <a href="https://dladusdn4562-bot.github.io/seumim-main/">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="#" aria-disabled="true">Care</a>
+        <a href="#" aria-disabled="true">About US</a>
+      </nav>
+      <div class="gnb__util">
+        <a href="#" aria-label="검색"><img src="images/icon-search.svg" alt="" width="20" height="20" /></a>
+        <a href="#" aria-label="로그인"><img src="images/icon-login.svg" alt="" width="20" height="20" /></a>
+        <a href="#" aria-label="마이페이지"><img src="images/icon-mypage.svg" alt="" width="20" height="20" /></a>
+        <a href="#" aria-label="장바구니" class="gnb__cart"><img src="images/icon-cart.svg" alt="" width="20" height="20" /><span>1</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===== 1. 비주얼 ===== -->
+    <div class="visual"><img src="images/shop-hero.png" alt="스밈 척추 정렬 조끼, 넥&amp;숄더 밴드, 에어셀 벨트" /></div>
+
+    <!-- ===== 2. 상품 목록 =====
+         카테고리 : 주소 뒤 #neck / #spine / #pelvis 로 바로 열 수 있음 (예: shop.html#spine)
+         상품 이미지 : --x --y --w --h 는 385×435 칸 안에서의 위치·크기 (디자인 px) -->
+    <div class="shop" id="shop">
+      <h1 class="sr-only">Shop 전체 상품</h1>
+
+      <nav class="cate" aria-label="상품 카테고리">
+        <a href="#neck">어깨 · 경추 케어 (5)</a>
+        <a href="#spine">척추 · 허리 케어 (5)</a>
+        <a href="#pelvis">골반 · 하체 케어 (5)</a>
+        <a href="#all" aria-current="true">전체 (15)</a>
+      </nav>
+
+      <div class="sort" id="sort">
+        <button type="button" class="sort__btn" aria-expanded="false" aria-controls="sortList"><span>추천순</span><img src="images/chevron-right.svg" alt="" width="26" height="26" /></button>
+        <ul class="sort__list" id="sortList" hidden>
+          <li><button type="button" data-sort="default" aria-pressed="true">추천순</button></li>
+          <li><button type="button" data-sort="low" aria-pressed="false">낮은 가격순</button></li>
+          <li><button type="button" data-sort="high" aria-pressed="false">높은 가격순</button></li>
+        </ul>
+      </div>
+
+      <div class="lines">
+        <!-- 어깨 · 경추 케어 -->
+        <section class="line" data-line="neck" aria-label="어깨 · 경추 케어">
+          <article class="rep">
+            <a href="#" class="rep__link">
+              <span class="rep__img"><img src="images/main-neck-band.png" alt="" /></span>
+              <span class="rep__label">[대표]</span>
+              <h2 class="rep__name">0.1mm 심리스 넥&amp;숄더 밴드</h2>
+              <p class="rep__tags"><span>#말린 어깨</span><span>#38g 무봉제</span></p>
+              <p class="rep__price">59,000원 <del>89,000원</del></p>
+            </a>
+            <button type="button" class="like" data-id="neck-1" aria-pressed="false" aria-label="0.1mm 심리스 넥&amp;숄더 밴드 찜하기"></button>
+          </article>
+          <ul class="line__list">
+            <li class="item" data-price="34000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:0; --y:0; --w:385; --h:435"><img src="images/neck-sleeve.png" alt="" style="left:-0.36%; top:27.77%; width:100.78%; height:44.6%" /></span></span>
+                <h3 class="item__name">경추 릴렉스 넥 서포터 슬리브</h3>
+                <p class="item__tags"><span>#턱 당김 유도</span><span>#C커브 지지</span></p>
+                <p class="item__price">34,000원</p>
+              </a>
+              <button type="button" class="like" data-id="neck-2" aria-pressed="false" aria-label="경추 릴렉스 넥 서포터 슬리브 찜하기"></button>
+            </li>
+            <li class="item" data-price="28000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:0.74; --y:48.08; --w:384.504; --h:340.319"><img src="images/neck-sheet.png" alt="" style="left:-165.53%; top:0%; width:265.53%; height:100%" /></span></span>
+                <h3 class="item__name">승모근 마이크로 릴렉스 패드</h3>
+                <p class="item__tags"><span>#승모근 긴장 완화</span><span>#슬림패드</span></p>
+                <p class="item__price">28,000원</p>
+              </a>
+              <button type="button" class="like" data-id="neck-3" aria-pressed="false" aria-label="승모근 마이크로 릴렉스 패드 찜하기"></button>
+            </li>
+            <li class="item" data-price="49000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:55; --y:3; --w:275; --h:429"><img src="images/neck-sheet.png" alt="" style="left:-196.13%; top:0.09%; width:467.93%; height:99.99%" /></span></span>
+                <h3 class="item__name">0.1mm 심리스 밸런스 이너웨어</h3>
+                <p class="item__tags"><span>#셔츠 속 은폐</span><span>#견갑골 지지</span></p>
+                <p class="item__price">49,000원</p>
+              </a>
+              <button type="button" class="like" data-id="neck-4" aria-pressed="false" aria-label="0.1mm 심리스 밸런스 이너웨어 찜하기"></button>
+            </li>
+            <li class="item" data-price="39000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:2.98; --y:58.51; --w:379.043; --h:318.723"><img src="images/neck-sheet.png" alt="" style="left:-2.21%; top:0%; width:252.26%; height:100%" /></span></span>
+                <h3 class="item__name">경추 스트레칭 에어셀 서포터</h3>
+                <p class="item__tags"><span>#공기주입이완</span><span>#데스크케어</span></p>
+                <p class="item__price">39,000원</p>
+              </a>
+              <button type="button" class="like" data-id="neck-5" aria-pressed="false" aria-label="경추 스트레칭 에어셀 서포터 찜하기"></button>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 척추 · 허리 케어 -->
+        <section class="line" data-line="spine" aria-label="척추 · 허리 케어">
+          <article class="rep">
+            <a href="#" class="rep__link">
+              <span class="rep__img"><img src="images/main-spine-vest.png" alt="" /></span>
+              <span class="rep__label">[대표]</span>
+              <h2 class="rep__name">3D 에어로 메쉬 척추 정렬 조끼</h2>
+              <p class="rep__tags"><span>#쿨링 메쉬</span><span>#4중 동적 텐션</span></p>
+              <p class="rep__price">54,000원 <del>79,000원</del></p>
+            </a>
+            <button type="button" class="like" data-id="spine-1" aria-pressed="false" aria-label="3D 에어로 메쉬 척추 정렬 조끼 찜하기"></button>
+          </article>
+          <ul class="line__list">
+            <li class="item" data-price="54000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:0; --y:0; --w:385; --h:435"><img src="images/lumbar-underwear.png" alt="" /></span></span>
+                <h3 class="item__name">0.1mm 심리스 럼버 서포트 언더웨어</h3>
+                <p class="item__tags"><span>#요추4~5번 지지</span><span>#슬렉스 핏</span></p>
+                <p class="item__price">54,000원</p>
+              </a>
+              <button type="button" class="like" data-id="spine-2" aria-pressed="false" aria-label="0.1mm 심리스 럼버 서포트 언더웨어 찜하기"></button>
+            </li>
+            <li class="item" data-price="45000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:0.74; --y:73.4; --w:384.255; --h:288.936"><img src="images/back-pad.png" alt="" /></span></span>
+                <h3 class="item__name">척추 체압 분산 에르고 등받이 패드</h3>
+                <p class="item__tags"><span>#요추 전만 복원</span><span>#의자 밀착</span></p>
+                <p class="item__price">45,000원</p>
+              </a>
+              <button type="button" class="like" data-id="spine-3" aria-pressed="false" aria-label="척추 체압 분산 에르고 등받이 패드 찜하기"></button>
+            </li>
+            <li class="item" data-price="42000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:0; --y:74.15; --w:385; --h:287.447"><img src="images/waist-band.png" alt="" /></span></span>
+                <h3 class="item__name">심리스 코어 허리 밸런스 밴드</h3>
+                <p class="item__tags"><span>#복부 코어 지지</span><span>#초슬림</span></p>
+                <p class="item__price">42,000원</p>
+              </a>
+              <button type="button" class="like" data-id="spine-4" aria-pressed="false" aria-label="심리스 코어 허리 밸런스 밴드 찜하기"></button>
+            </li>
+            <li class="item" data-price="48000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:0; --y:0; --w:385; --h:435"><img src="images/cooling-sleeveless.png" alt="" style="left:8.05%; top:3.42%; width:84.42%; height:93.36%" /></span></span>
+                <h3 class="item__name">에어로 쿨링 척추 지지 슬리브리스</h3>
+                <p class="item__tags"><span>#통기성 쿨링</span><span>#이너 착용</span></p>
+                <p class="item__price">48,000원</p>
+              </a>
+              <button type="button" class="like" data-id="spine-5" aria-pressed="false" aria-label="에어로 쿨링 척추 지지 슬리브리스 찜하기"></button>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 골반 · 하체 케어 -->
+        <section class="line" data-line="pelvis" aria-label="골반 · 하체 케어">
+          <article class="rep rep--crop">
+            <a href="#" class="rep__link">
+              <span class="rep__img"><img src="images/main-pelvic-belt.png" alt="" /></span>
+              <span class="rep__label">[대표]</span>
+              <h2 class="rep__name">골반 수평 유지 에어셀 벨트</h2>
+              <p class="rep__tags"><span>#다리꼬기 완화</span><span>#착석 수평</span></p>
+              <p class="rep__price">69,000원 <del>99,000원</del></p>
+            </a>
+            <button type="button" class="like" data-id="pelvis-1" aria-pressed="false" aria-label="골반 수평 유지 에어셀 벨트 찜하기"></button>
+          </article>
+          <ul class="line__list">
+            <li class="item" data-price="43000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:27.55; --y:5.64; --w:329.894; --h:423.723"><img src="images/pelvic-shorts.png" alt="" /></span></span>
+                <h3 class="item__name">골반 밸런스 심리스 숏팬츠</h3>
+                <p class="item__tags"><span>#골반 비대칭 방지</span><span>#이너 쇼츠</span></p>
+                <p class="item__price">43,000원</p>
+              </a>
+              <button type="button" class="like" data-id="pelvis-2" aria-pressed="false" aria-label="골반 밸런스 심리스 숏팬츠 찜하기"></button>
+            </li>
+            <li class="item" data-price="52000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:5.21; --y:58.51; --w:375.319; --h:318.723"><img src="images/seat-cushion.png" alt="" /></span></span>
+                <h3 class="item__name">좌골 체압 분산 3D 허니콤 방석</h3>
+                <p class="item__tags"><span>#좌우 체압 분산</span><span>#통기성</span></p>
+                <p class="item__price">52,000원</p>
+              </a>
+              <button type="button" class="like" data-id="pelvis-3" aria-pressed="false" aria-label="좌골 체압 분산 3D 허니콤 방석 찜하기"></button>
+            </li>
+            <li class="item" data-price="33000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:17.13; --y:32.45; --w:350.745; --h:370.106"><img src="images/hip-supporter.png" alt="" /></span></span>
+                <h3 class="item__name">0.1mm 고관절 수평 밸런스 서포터</h3>
+                <p class="item__tags"><span>#3초 착용</span><span>#보행 수평 유지</span><span>#사타구니오픈</span></p>
+                <p class="item__price">33,000원</p>
+              </a>
+              <button type="button" class="like" data-id="pelvis-4" aria-pressed="false" aria-label="0.1mm 고관절 수평 밸런스 서포터 찜하기"></button>
+            </li>
+            <li class="item" data-price="29000">
+              <a href="#" class="item__link">
+                <span class="item__img"><span class="item__crop" style="--x:18.29; --y:0; --w:348; --h:434"><img src="images/air-lumbar.png" alt="" /></span></span>
+                <h3 class="item__name">출장용 에어 럼버 팽창 앵커</h3>
+                <p class="item__tags"><span>#기차 , 비행기</span><span>#1초 공기</span></p>
+                <p class="item__price">29,000원</p>
+              </a>
+              <button type="button" class="like" data-id="pelvis-5" aria-pressed="false" aria-label="출장용 에어 럼버 팽창 앵커 찜하기"></button>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== 푸터 : 항목 모두 링크. 아직 연결할 페이지가 없어 href="#" (클릭해도 이동 없음) — 주소가 생기면 href 만 바꾸면 됨 ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__cols">
+        <div class="footer__brand">
+          <p class="footer__logo"><a href="https://dladusdn4562-bot.github.io/seumim-main/">SEUMIM <small>0.1mm</small></a></p>
+          <p><a href="#">스밈(SEUMIM)은 0.1mm 무봉제 전도성 센서 섬유 기술을 바탕으로 일상 속에 바른 균형을 설계하는 하이엔드 테크 웰니스 플랫폼입니다.</a></p>
+        </div>
+        <div class="footer__col">
+          <h3><a href="#all">제품 라인업 (15)</a></h3>
+          <ul><li><a href="#neck">어깨·경추 케어 라인 (5)</a></li><li><a href="#spine">척추·허리 케어 라인 (5)</a></li><li><a href="#pelvis">골반·하체 케어 라인 (5)</a></li></ul>
+        </div>
+        <div class="footer__col footer__col--line">
+          <h3><a href="#">고객 신뢰 센터</a></h3>
+          <ul><li><a href="#">30일 무료 시착 정책</a></li><li><a href="#">1초 스마트 사이즈 가이드</a></li><li><a href="#">전국 12개 웰니스 센터</a></li><li><a href="#">브랜드 스토리 (Our Story)</a></li></ul>
+        </div>
+        <div class="footer__col footer__col--line">
+          <h3><a href="#">CS 고객센터</a></h3>
+          <p class="footer__tel"><a href="tel:1588-9240">1588-9240</a></p>
+          <ul class="footer__hours"><li><a href="#">평일 09:30 ~ 18:30 (점심 12:30 ~ 13:30)</a></li><li><a href="#">주말 및 공휴일 1:1 카카오톡 상담 운영</a></li></ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p><a href="#">© 2026 SEUMIM Inc. All rights reserved. 30일 안심 무료 맞교환/반품 100% 보장.</a></p>
+        <p class="footer__links"><a href="#">이용약관</a><a href="#">개인정보처리방침</a><a href="#">사업자정보확인</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
