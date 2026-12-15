@@ -10,6 +10,12 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+KR:wght@400;500;800;900&family=Noto+Serif+KR:wght@300&family=Playfair+Display:wght@400;600;700&family=Roboto:wght@500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="stylesheet" href="css/style.css" />
+
+  <!-- 메인페이지를 미리 받아 두어 이동할 때 빈 화면이 안 보이게 -->
+  <link rel="prefetch" as="image" href="https://dladusdn4562-bot.github.io/seumim-main/images/hero.png" />
+  <script type="speculationrules">
+  { "prefetch": [{ "where": { "href_matches": "/seumim-main/*" }, "eagerness": "moderate" }] }
+  </script>
 </head>
 <body>
 
